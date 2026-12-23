@@ -1,7 +1,7 @@
 ---
 # Documentation: https://sourcethemes.com/academic/docs/managing-content/
 
-title: "The Adoption of Non-Rival Inputs and Firm Scope"
+title: "The Adoption of Non-Rival Inputs and Firm Scope (R&R JPE-Macro)"
 authors: ["Xian Jiang","Hannah Rubinton"]
 date: 2025-12-01T20:18:55-04:00
 doi: ""
